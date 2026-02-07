@@ -42,13 +42,13 @@ return {
     vim.keymap.set('n', '<Leader>gs', function() require('gitsigns').preview_hunk() end, opts)
 
     -- Añadir cambios al index (Git add)
-    vim.keymap.set('n', '<Leader>ga', function() require('gitsigns').stage_hunk() end, opts)
+    --vim.keymap.set('n', '<Leader>ga', function() require('gitsigns').stage_hunk() end, opts)
 
     -- Eliminar cambios del index (Git reset)
-    vim.keymap.set('n', '<Leader>gr', function() require('gitsigns').reset_hunk() end, opts)
+    --vim.keymap.set('n', '<Leader>gr', function() require('gitsigns').reset_hunk() end, opts)
 
     -- Deshacer todos los cambios en el archivo
-    vim.keymap.set('n', '<Leader>gR', function() require('gitsigns').reset_buffer() end, opts)
+    --vim.keymap.set('n', '<Leader>gR', function() require('gitsigns').reset_buffer() end, opts)
 
     -- Ver blame en la línea actual (toggle)
     vim.keymap.set('n', '<Leader>gb', function() require('gitsigns').toggle_current_line_blame() end, opts)
@@ -60,6 +60,6 @@ return {
     vim.keymap.set('n', '<Leader>gD', function() require('gitsigns').diffthis('~1') end, opts)
 
     -- Desactivar/activar Gitsigns
-    vim.keymap.set('n', '<Leader>gx', function() require('gitsigns').toggle_signs() end, opts)
+    --vim.keymap.set('n', '<Leader>gx', function() require('gitsigns').toggle_signs() end, opts)
   end
 }

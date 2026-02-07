@@ -7,6 +7,7 @@ vim.opt.number = true
 vim.opt.clipboard = "unnamedplus"
 vim.g.mapleader = ' '
 vim.keymap.set('n', '<leader>wq', ':wq<CR>', { noremap = true, silent = true })
+vim.keymap.set('n', '<leader>q', ':q<CR>')
 vim.keymap.set('n', '<C-s>', ':w<CR>', { noremap = true, silent = true })
 vim.api.nvim_set_keymap('i', '<CapsLock>', '<Esc>', { noremap = true, silent = true })
 vim.api.nvim_set_keymap('n', '<CapsLock>', '<Nop>', { noremap = true, silent = true })
